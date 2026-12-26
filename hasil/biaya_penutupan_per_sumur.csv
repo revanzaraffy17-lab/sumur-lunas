@@ -1,0 +1,16 @@
+komponen,rendah_rp_juta,sedang_rp_juta,tinggi_rp_juta,label,dasar
+"Survei awal, uji gas (LEL/H2S), dokumentasi",1.0,2.0,3.0,asumsi,asumsi; alat multi-gas detector sudah dipakai Pertamina EP saat menutup sumur ilegal (ideaa.id 2022)
+"Cabut pipa/timba, kru 5 orang x 2-4 hari",2.0,5.3,10.0,asumsi,"asumsi; upah kru terampil Rp250-500 ribu/hari, UMP Sumsel 2026 Rp3,94 juta/bulan (Katadata)"
+"Semen + aditif (sumbat penuh 100-200 m, pipa 4-6 inci)",2.6,5.4,11.4,turunan,"turunan; volume pi/4*d^2*L + ekses 20-50%, ~0,038 m3/sak, Rp60-90 ribu/sak (Medcom Mar 2026)"
+Sewa pompa semen kecil + mobilisasi,5.0,10.0,20.0,asumsi,asumsi; turun ~3% per sumur tambahan per kontrak (Raimi dkk. 2021)
+"Potong kepala sumur, pelat penanda, tag GPS/QR",1.0,2.0,3.0,asumsi,asumsi
+"Pemulihan tanah tercemar (7,5 / 20 / 60 m3)",2.3,15.0,90.0,turunan,"turunan; Rp0,3 / 0,75 / 1,5 juta per m3, setara EUR20-80/m3, di bawah rerata Eropa EUR167/m3 (Desrina 2011)"
+Revegetasi / fitoremediasi lahan,1.0,3.0,5.0,asumsi,asumsi
+Pengawasan teknis bersertifikat + pelaporan,2.0,5.0,10.0,asumsi,asumsi
+Kontingensi (%),20,25,30,asumsi,
+TOTAL,20.3,59.6,198.1,turunan,jumlah komponen x (1+kontingensi)
+
+pembanding:anchor_drill_capex,,,,literatur/laporan,"Modal buka satu sumur ilegal Rp30 juta (Antara, 8 Okt 2022); Rp60 juta di Aceh Timur (Rangkuty dkk. 2024)"
+pembanding:anchor_us_plug,,,,literatur/laporan,"Plugging saja rerata ~USD20.300 (median 14.500), plugging+reklamasi rerata ~USD75.600 (median 52.600) (Raimi dkk. 2021); IIJA rerata USD67.000, median USD35.000 (Raimi & Cilento 2026)"
+pembanding:anchor_kkks,,,,literatur/laporan,"P&A sumur KKKS dengan rig 450 HP: Rp6,06-8,37 miliar (Suhascaryo dkk. 2023)"
+pembanding:anchor_emergency,,,,literatur/laporan,"Satu sumur ilegal menyembur di Batanghari: estimasi Rp3,3 miliar (ideaa.id, 10 Okt 2022, mengutip Pertamina)"

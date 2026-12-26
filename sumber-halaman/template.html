@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumur Lunas: siapa yang menutup sumurnya?</title>
+<meta name="description" content="Timba satu sumur minyak rakyat sampai habis, lalu lihat apakah uang untuk menutupnya sudah terkumpul. Purwarupa interaktif: paspor sumur, tarif, antrean penutupan, dan audit.">
+<meta name="theme-color" content="#0f3a2b">
+<meta property="og:title" content="Minyaknya habis. Siapa yang menutup sumurnya?">
+<meta property="og:description" content="Purwarupa interaktif Sumur Lunas: menabung biaya penutupan dari setiap barel.">
+<meta property="og:image" content="https://revanzaraffy17-lab.github.io/sumur-lunas/pratinjau.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d6e8a3'/%3E%3Cpath d='M15 3 4 29h4l8-19 8 19h4L17 3zM14 12h4v17h-4z' fill='%230f3a2b'/%3E%3C/svg%3E">
+<style>/*FONTS*/</style>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<a class="lompat" href="#paspor">Lewati ke paspor sumur</a>
+<nav class="bar" aria-label="Bagian halaman">
+<a class="merek" href="#permukaan">Sumur Lunas</a>
+<a class="lebih" href="#semua">Semua sumur</a><a href="#paspor">Paspor</a><a href="#tangga">Tarif</a><a href="#antrean">Antrean</a><a href="#audit">Audit</a><a class="lebih" href="#dasar">Tutup</a>
+</nav>
+<noscript><p class="tanpa-js">Halaman ini butuh JavaScript untuk menghitung. Modelnya bisa dibaca di github.com/revanzaraffy17-lab/sumur-lunas.</p></noscript>
+
+<div id="kolom" aria-hidden="true">
+<div class="pipa"><i id="semen"></i></div>
+<div id="tik"></div>
+<div class="canting" id="canting"><b></b><span id="dalam">0 m</span></div>
+</div>
+
+<main>
+<header class="lapis" id="permukaan">
+<div class="layar" id="layar1">
+<div class="panggung" aria-hidden="true">
+<svg id="langit" viewBox="0 0 1400 700" preserveAspectRatio="xMaxYMax slice"></svg>
+<svg id="desa" viewBox="0 0 1400 600" preserveAspectRatio="xMaxYMax slice"></svg>
+<svg id="menara" viewBox="0 0 200 420" preserveAspectRatio="xMidYMax meet"></svg>
+</div>
+<div class="isi muka">
+<div class="buka" id="buka">
+<h1>Minyaknya habis. <span>Siapa yang menutup sumurnya?</span></h1>
+<p class="lead">Menutup satu sumur rakyat dengan aman butuh sekitar Rp60 juta. Gulir untuk menimba sumur ini sampai habis, lalu lihat apakah uangnya ada.</p>
+</div>
+<div class="tahun" id="tahun">
+<p class="angka" id="thnv">2027</p>
+<p class="kabar" id="kabar" role="status"></p>
+</div>
+<div class="kemudi">
+<fieldset><legend>Dari setiap barel</legend><div class="pilih" id="mode"><button type="button" data-m="cicil" aria-pressed="true">Sisihkan 5%</button><button type="button" data-m="tidak" aria-pressed="false">Jangan sisihkan</button></div></fieldset>
+<fieldset><legend>Barel per hari</legend><div class="pilih" id="ukuran"><button type="button" data-q="0.25" aria-pressed="false">0,25</button><button type="button" data-q="1.2" aria-pressed="true">1,2</button><button type="button" data-q="2.5" aria-pressed="false">2,5</button></div></fieldset>
+<button type="button" class="utama" id="timba">Tahan untuk menimba</button>
+</div>
+</div>
+</div>
+</header>
+
+<section class="lapis" id="semua" aria-labelledby="h-semua">
+<div class="isi cerita-gulir">
+<div class="lekat"><canvas id="titik" role="img" aria-label="4.510 titik, satu titik mewakili sepuluh sumur"></canvas></div>
+<div class="langkah" id="langkah-semua">
+<div class="tahap"><h2 id="h-semua">Tadi baru satu. Yang terdata 45.095.</h2><p>Satu titik di sini mewakili sepuluh sumur minyak rakyat hasil pendataan Kementerian ESDM tahun 2025.</p></div>
+<div class="tahap"><h3>Sebagian sudah hampir kering</h3><p>Titik yang jatuh ke dasar adalah sumur yang hampir tidak bisa menabung lagi, sekitar <b id="t-warisan"></b> dari semuanya. Penutupannya perlu dana publik sekali jalan.</p>
+<fieldset><legend>Kalau rata-rata produksinya</legend><div class="pilih" id="skenario"><button type="button" data-q="0.275" aria-pressed="true">Rendah</button><button type="button" data-q="0.645" aria-pressed="false">Setara Musi Banyuasin</button></div></fieldset></div>
+<div class="tahap"><h3>Sisanya habis bergiliran, kecuali tahun 2029</h3><p>Sekarang titiknya berbaris menurut tahun sumurnya harus ditutup. Barisan 2029 menjulang karena sumur yang gagal memenuhi standar harus berhenti tahun itu. Di sini porsinya dianggap 25%.</p>
+<p class="kecil">Jumlah sumur adalah data resmi. Pembagiannya hasil model dengan sebaran produksi yang masih asumsi. Barisan paling kanan memuat tahun 2056 dan sesudahnya.</p></div>
+</div>
+</div>
+</section>
+
+<section class="lapis" id="paspor" aria-labelledby="h-paspor">
+<div class="isi">
+<div class="judul"><h2 id="h-paspor">Setiap sumur punya paspor</h2>
+<p class="lead">Isinya bukan cuma identitas. Paspor mencatat berapa utang penutupan yang sudah lunas. Yang ini milik sumur yang baru kamu timba.</p></div>
+<article class="buku" aria-label="Paspor sumur">
+<div class="hal kiri">
+<div class="kop"><b>Paspor sumur</b><span id="p-status"></span></div>
+<div class="data">
+<dl>
+<div><dt>Nomor</dt><dd id="p-id"></dd></div>
+<div><dt>Tahun</dt><dd id="p-year"></dd></div>
+<div><dt>Lokasi</dt><dd>Musi Banyuasin (contoh)</dd></div>
+<div><dt>Produksi terukur</dt><dd id="p-q"></dd></div>
+<div><dt>Harga ke penambang</dt><dd id="p-pen"></dd></div>
+<div><dt>Pungutan</dt><dd id="p-levy"></dd></div>
+</dl>
+<div class="qr" id="qr" role="img" aria-label="Kode QR paspor"></div>
+</div>
+<div class="mrz" id="mrz" aria-hidden="true"></div>
+</div>
+<div class="hal kanan" id="lembar">
+<div class="kop"><b>Saldo lunas</b><span id="p-saldo"></span></div>
+<svg class="grafik" id="c1" role="img" aria-label="Saldo lunas per tahun dibanding biaya tutup"></svg>
+<div class="cap" id="cap" aria-hidden="true"></div>
+</div>
+</article>
+<p class="cerita" id="cerita1" role="status"></p>
+<div class="tombol alat">
+<button type="button" class="utama" id="salin">Salin tautan paspor ini</button>
+<button type="button" class="tepi" id="cetak">Cetak paspor</button>
+<p class="pesan" id="pesan1" role="status"></p>
+</div>
+<form class="atur" id="f1" autocomplete="off">
+<div class="geser lebar"><label for="yr">Buka halaman tahun <output id="yrv"></output></label><input type="range" id="yr" min="1" max="16" step="1" value="3"></div>
+<div class="geser"><label for="q0">Produksi awal <output id="q0v"></output></label><input type="range" id="q0" min="0.05" max="5" step="0.05" value="1.2"></div>
+<div class="geser"><label for="cost">Biaya tutup <output id="costv"></output></label><input type="range" id="cost" min="20" max="198" step="0.1" value="59.6"></div>
+<div class="geser"><label for="serah">Minyak yang diserahkan <output id="serahv"></output></label><input type="range" id="serah" min="50" max="100" step="1" value="100"></div>
+<details class="lebar"><summary>Ubah asumsi lain</summary>
+<div class="atur dalam">
+<div class="geser"><label for="D">Turun per tahun <output id="Dv"></output></label><input type="range" id="D" min="5" max="40" step="1" value="15"></div>
+<div class="geser"><label for="icp">Harga minyak (ICP) <output id="icpv"></output></label><input type="range" id="icp" min="40" max="140" step="1" value="90"></div>
+<div class="geser"><label for="tarif">Tarif pungutan <output id="tarifv"></output></label><input type="range" id="tarif" min="5" max="8" step="1" value="5"></div>
+</div>
+<div class="kotak3">
+<div><label for="id">Nomor sumur</label><input type="text" id="id" maxlength="16" value="MUBA-0168"></div>
+<div><label for="kurs">Kurs (Rp per USD)</label><input type="number" id="kurs" min="5000" max="40000" step="100" value="18400"></div>
+<div><label for="r">Bunga (% per tahun)</label><input type="number" id="r" min="0" max="15" step="0.5" value="4"></div>
+<div><label for="qec">Batas habis (barel per hari)</label><input type="number" id="qec" min="0.01" max="2" step="0.05" value="0.1"></div>
+</div></details>
+<button type="button" class="tepi" id="reset1">Kembalikan sumur contoh</button>
+</form>
+</div>
+</section>
+
+<section class="lapis" id="tangga" aria-labelledby="h-tangga">
+<div class="isi">
+<div class="judul"><h2 id="h-tangga">Atur tarifnya. Jangan sampai dana minus.</h2>
+<p class="lead">Akhir 2029, sumur yang gagal standar harus berhenti dan tagihannya datang sekaligus. Seret batang untuk mengubah tarif tiap tahun, lalu cari yang paling ringan tanpa membuat dana minus.</p></div>
+<p class="vonis" id="vonis" role="status"></p>
+<div class="grafik2">
+<h3>Tarif pungutan, % harga minyak</h3>
+<svg class="grafik seret" id="c2" role="group" aria-label="Tarif tiap tahun. Pakai panah kiri dan kanan untuk pindah tahun, atas dan bawah untuk mengubah tarif."></svg>
+<h3>Saldo dana bersama, Rp miliar</h3>
+<svg class="grafik" id="c3" role="img" aria-label="Saldo dana per tahun"></svg>
+</div>
+<div class="tombol" id="kebijakan" role="group" aria-label="Aturan tarif">
+<button type="button" class="tepi" data-p="TL">Pakai Tangga Lunas</button>
+<button type="button" class="tepi" data-p="T5">Tetap 5%</button>
+<button type="button" class="tepi" data-p="T8">Tetap 8%</button>
+<button type="button" class="tepi" data-p="TL6">Tangga tanpa melihat 2029</button>
+</div>
+<p class="cerita" id="cerita2"></p>
+<form class="atur" id="f2" autocomplete="off">
+<fieldset class="lebar"><legend>Biaya rerata menutup satu sumur</legend><div class="pilih" id="biaya2"><button type="button" data-c="46.8" aria-pressed="false">Rp46,8 juta</button><button type="button" data-c="59.6" aria-pressed="true">Rp59,6 juta</button><button type="button" data-c="93" aria-pressed="false">Rp93 juta</button></div></fieldset>
+<details class="lebar"><summary>Ubah asumsi lain</summary><div class="kotak3">
+<div><label for="N">Jumlah sumur terdata</label><input type="number" id="N" min="100" max="100000" step="1" value="45095"></div>
+<div><label for="mq">Produksi rerata (barel per hari)</label><input type="number" id="mq" min="0.05" max="3" step="0.005" value="0.275"></div>
+<div><label for="sg">Sebaran produksi (sigma)</label><input type="number" id="sg" min="0.3" max="2" step="0.1" value="1.1"></div>
+<div><label for="cost2">Biaya rerata (Rp juta)</label><input type="number" id="cost2" min="5" max="400" step="0.1" value="59.6"></div>
+<div><label for="icp2">Harga minyak (USD per barel)</label><input type="number" id="icp2" min="20" max="200" step="1" value="90"></div>
+<div><label for="ff">Berhenti pada 2029 (% sumur)</label><input type="number" id="ff" min="0" max="100" step="1" value="25"></div>
+<div><label for="u">Produksi tak terukur (%)</label><input type="number" id="u" min="0" max="90" step="1" value="0"></div>
+<div><label for="r2">Bunga (% per tahun)</label><input type="number" id="r2" min="0" max="15" step="0.5" value="4"></div>
+</div>
+<p class="kecil">Satu jalur nilai tengah dengan 4.000 sumur contoh, jadi hasilnya bukan peluang. Rp46,8 juta adalah rerata bila biaya berhasil ditahan paling tinggi Rp60 juta. Rp93 juta adalah rerata seluruh sebaran biaya.</p>
+</details>
+</form>
+</div>
+</section>
+
+<section class="lapis gelap" id="antrean" aria-labelledby="h-antrean">
+<div class="isi">
+<div class="judul"><h2 id="h-antrean"><span id="n-antre">60</span> sumur menunggu. Mana yang ditutup dulu?</h2>
+<p class="lead">Dana dan kru terbatas. Pilih sumurmu di peta, lalu bandingkan dengan pilihan paspor. Makin ke kiri makin dekat rumah. Makin tinggi makin banyak gas yang bocor.</p></div>
+<div class="dua">
+<div class="peta"><svg class="grafik" id="c4" role="group" aria-label="Peta 60 sumur contoh"></svg>
+<ul class="legenda" id="legenda" aria-label="Kondisi kepala sumur"></ul>
+<p class="kecil">Makin besar tandanya, makin mahal biaya tutupnya.</p></div>
+<div class="kas">
+<div class="sisa"><span>Sisa dana</span><b id="sisa"></b><div class="takar"><i id="takar"></i></div></div>
+<div class="sisa"><span>Jatah kru tahun ini</span><b id="jatah"></b></div>
+<p class="pesan" id="pesan3" role="status"></p>
+<div class="tombol"><button type="button" class="utama" id="banding">Bandingkan dengan paspor</button><button type="button" class="tepi" id="kosong">Kosongkan</button></div>
+<div id="hasil3"></div>
+</div>
+</div>
+<form class="atur" autocomplete="off">
+<div class="geser"><label for="dana">Dana tahun ini <output id="danav"></output></label><input type="range" id="dana" min="100" max="3000" step="50" value="900"></div>
+<div class="geser"><label for="kru">Kru <output id="kruv"></output></label><input type="range" id="kru" min="1" max="4" step="1" value="1"></div>
+<details class="lebar"><summary>Cara paspor menghitung</summary>
+<p>Setiap sumur mendapat 0 sampai 3 poin untuk tiga hal. Jumlah poin dibagi biaya tutupnya, sehingga sumur berbahaya yang murah ditutup didahulukan.</p>
+<div class="gulir"><table><thead><tr><th>Poin</th><th>Jarak ke rumah</th><th>Gas metana</th><th>Kepala sumur</th></tr></thead><tbody><tr><td>3</td><td>di bawah 50 m</td><td>mulai 9 g per jam</td><td>bocor</td></tr><tr><td>2</td><td>di bawah 150 m</td><td>mulai 3,4 g per jam</td><td>terbuka</td></tr><tr><td>1</td><td>di bawah 500 m</td><td>mulai 1 g per jam</td><td>retak</td></tr></tbody></table></div>
+<p class="kecil">Batas gas berasal dari ambang impas metana pada biaya Rp59,6 juta. Batas jarak dan poin kondisi masih usulan, dan perlu ditetapkan bersama pengawas migas saat uji coba.</p></details>
+<details class="lebar"><summary>Tabel 22 sumur teratas</summary><div class="gulir" tabindex="0" role="region" aria-label="Tabel antrean"><table><thead><tr><th>Sumur</th><th>Jarak (m)</th><th>Gas (g/jam)</th><th>Kondisi</th><th>Biaya (Rp juta)</th><th>Poin</th><th>Skor</th><th>Tahun ini</th></tr></thead><tbody id="t3"></tbody></table></div></details>
+<details class="lebar" id="milikmu"><summary>Pakai data sumurmu sendiri</summary>
+<p>Unggah berkas CSV dengan kolom <b>id, jarak, emisi, kondisi, biaya</b>. Jarak dalam meter, emisi dalam gram metana per jam, biaya dalam juta rupiah, dan kondisi berisi baik, retak, terbuka, atau bocor. Berkasnya dibaca di perangkatmu dan tidak dikirim ke mana pun.</p>
+<div class="tombol"><label class="utama berkas" for="berkas">Pilih berkas CSV</label><input type="file" id="berkas" accept=".csv,text/csv"><button type="button" class="tepi" id="contohcsv">Unduh contoh CSV</button><button type="button" class="tepi" id="urutcsv">Unduh urutan paspor</button><button type="button" class="tepi" id="balikcsv" hidden>Kembali ke 60 sumur contoh</button></div>
+<p class="pesan" id="pesan6" role="status"></p></details>
+</form>
+</div>
+</section>
+
+<section class="lapis gelap" id="audit" aria-labelledby="h-audit">
+<div class="isi">
+<div class="judul"><h2 id="h-audit">Enam dari 60 laporan dipotong. Yang mana?</h2>
+<p class="lead">Setiap kotak adalah laporan produksi satu sumur selama 24 bulan. Produksi yang jujur turun pelan. Tandai enam yang paling mencurigakan, lalu buka jawabannya.</p></div>
+<div class="dua audit">
+<div class="lup"><h3 id="lupjud"></h3><svg class="grafik" id="c5" role="img" aria-label="Laporan bulanan sumur terpilih"></svg><p class="kecil" id="lupket"></p>
+<div class="tombol"><button type="button" class="utama" id="kunci">Buka jawaban</button><button type="button" class="tepi" id="ulang4">Main lagi</button></div>
+<p class="pesan" id="pesan4" role="status"></p></div>
+<div class="kisi" id="kisi"></div>
+</div>
+<details><summary>Yang tidak bisa dilihat program</summary><p>Laporan yang dipotong sejak bulan pertama tetap turun mulus, jadi dari grafik ia terlihat jujur. Karena itu uji mendadak dengan tangki ukur oleh kru dari desa lain tetap wajib.</p></details>
+</div>
+</section>
+
+<section class="lapis gelap" id="dasar" aria-labelledby="h-dasar">
+<div class="isi">
+<h2 id="h-dasar">Rp60 juta itu dipakai untuk apa?</h2>
+<p class="lead">Gulir untuk menutup satu sumur, langkah demi langkah. Notanya bertambah seiring pekerjaan.</p>
+<div class="cerita-gulir tutup">
+<div class="lekat">
+<svg id="irisan" viewBox="0 0 420 560" role="img" aria-label="Irisan sumur yang sedang ditutup"></svg>
+<div class="nota" aria-live="off"><p class="nota-judul">Nota penutupan</p><table><tbody id="nota"></tbody></table><p class="jumlah"><span>Jumlah</span><b id="nota-total"></b></p></div>
+</div>
+<ol class="langkah" id="langkah-tutup">
+<li class="tahap"><h3>Periksa gasnya dulu</h3><p>Kru mengukur gas dan tekanan di kepala sumur. Kalau ada gas beracun atau tekanan yang tidak turun, kru mundur dan sumurnya diserahkan ke kontraktor.</p></li>
+<li class="tahap"><h3>Angkat isinya</h3><p>Lima orang mencabut pipa atau timba dari lubang selama dua sampai empat hari.</p></li>
+<li class="tahap"><h3>Pompa semen dari dasar</h3><p>Semen mengisi lubang dari bawah sampai penuh, jadi tidak ada ruang kosong untuk gas.</p></li>
+<li class="tahap"><h3>Uji sumbatnya</h3><p>Setelah semen mengeras, kru menyentuh puncaknya dan mencari gelembung. Pengawas bersertifikat mencatat hasilnya.</p></li>
+<li class="tahap"><h3>Potong dan beri pelat</h3><p>Kepala sumur dipotong, lalu dipasangi pelat dengan kode yang membuka paspornya.</p></li>
+<li class="tahap"><h3>Pulihkan tanahnya</h3><p>Tanah yang tercemar minyak dicampur biochar dari tandan kosong sawit, kemudian ditanami. Gasnya diuji lagi pada bulan ke-6 dan ke-12.</p></li>
+</ol>
+</div>
+<div class="wajar">
+<h3>Apakah Rp60 juta masuk akal?</h3>
+<p>Kami mencocokkannya dengan belanja nyata program pemerintah di Kansas, Kentucky, dan Tennessee yang menutup 4.513 sumur, lalu menyetarakannya ke sumur 150 meter di Indonesia.</p>
+<svg class="grafik" id="c6" role="img" aria-label="Setara Rp43 juta untuk 1.964 sumur berdana negara bagian dan Rp77 juta untuk semua 4.513 sumur. Target Rp60 juta ada di antaranya. Rentang asumsi konversi Rp30 sampai 209 juta."></svg>
+<p class="kecil">Titiknya hasil konversi, bukan harga di Indonesia. Jadi Rp60 juta mungkin dicapai, tetapi optimistis, dan harus dibuktikan lewat uji coba.</p>
+</div>
+<div class="akhir">
+<h2>Sekarang giliranmu menutup sumur yang tadi.</h2>
+<button type="button" class="utama besar" id="semenkan">Pompa semen ke permukaan</button>
+</div>
+<div class="kaki">
+<p>Ini purwarupa, belum sistem siap pakai. Sumur pada antrean dan audit adalah 60 sumur buatan. Biaya, sebaran produksi, dan bobot antrean sebagian masih asumsi, jadi pakai angkanya untuk membandingkan aturan.</p>
+<details><summary>Rumus yang dipakai</summary><p>Produksi turun eksponensial dan sumur dianggap habis pada 0,1 barel per hari. Pungutan disetor di tengah tahun dan berbunga. KKKS membayar pengelola 80% ICP, pengelola membayar penambang paling tinggi 70% ICP (Permen ESDM 14/2025 Pasal 22 dan 23), sehingga margin pengelola per barel terukur adalah 10% ICP dikali porsi minyak yang diserahkan, dikurangi tarif.</p><p>Tangga Lunas menaikkan tarif 1 poin bila saldo ditambah proyeksi pungutan belum menutup sisa biaya tutup, dan menurunkannya 1 poin bila melebihi 1,2 kali, dalam rentang 5 sampai 8% ICP. Sebelum akhir 2029 tarif juga naik bila kas belum cukup untuk penutupan yang jatuh tempo tahun itu.</p></details>
+<p><a href="https://github.com/revanzaraffy17-lab/sumur-lunas">Kode dan model simulasinya di GitHub</a></p>
+</div>
+</div>
+</section>
+</main>
+<div id="tip" role="presentation" hidden></div>
+<script>/*QR_LIB*/</script>
+<script>/*MODEL*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+rerata_bph,jalur_kru,tahun,sumur_ditutup_P50,porsi_kumulatif_P50
+0.275,100 kru tetap sejak 2029,2027,20,0.0
+0.275,100 kru tetap sejak 2029,2028,740,0.017
+0.275,100 kru tetap sejak 2029,2029,1850,0.058
+0.275,100 kru tetap sejak 2029,2031,1850,0.14
+0.275,100 kru tetap sejak 2029,2032,1850,0.181
+0.275,100 kru tetap sejak 2029,2034,1850,0.263
+0.275,100 kru tetap sejak 2029,2036,1850,0.345
+0.275,100 kru tetap sejak 2029,2038,1850,0.427
+0.275,100 kru tetap sejak 2029,2039,1850,0.468
+0.275,100 kru tetap sejak 2029,2041,1850,0.55
+0.275,100 kru tetap sejak 2029,2046,1850,0.755
+0.275,100 kru tetap sejak 2029,2056,397,1.0
+0.275,tumbuh sampai 250 kru pada 2032,2027,20,0.0
+0.275,tumbuh sampai 250 kru pada 2032,2028,740,0.017
+0.275,tumbuh sampai 250 kru pada 2032,2029,1850,0.058
+0.275,tumbuh sampai 250 kru pada 2032,2031,3700,0.201
+0.275,tumbuh sampai 250 kru pada 2032,2032,4625,0.304
+0.275,tumbuh sampai 250 kru pada 2032,2034,4625,0.509
+0.275,tumbuh sampai 250 kru pada 2032,2036,4625,0.714
+0.275,tumbuh sampai 250 kru pada 2032,2038,4625,0.919
+0.275,tumbuh sampai 250 kru pada 2032,2039,722,0.935
+0.275,tumbuh sampai 250 kru pada 2032,2041,316,0.95
+0.275,tumbuh sampai 250 kru pada 2032,2046,153,0.974
+0.275,tumbuh sampai 250 kru pada 2032,2056,397,1.0
+0.645,100 kru tetap sejak 2029,2027,20,0.0
+0.645,100 kru tetap sejak 2029,2028,740,0.017
+0.645,100 kru tetap sejak 2029,2029,1850,0.058
+0.645,100 kru tetap sejak 2029,2031,1850,0.14
+0.645,100 kru tetap sejak 2029,2032,1850,0.181
+0.645,100 kru tetap sejak 2029,2034,1850,0.263
+0.645,100 kru tetap sejak 2029,2036,1850,0.345
+0.645,100 kru tetap sejak 2029,2038,1850,0.427
+0.645,100 kru tetap sejak 2029,2039,1850,0.468
+0.645,100 kru tetap sejak 2029,2041,1850,0.55
+0.645,100 kru tetap sejak 2029,2046,1850,0.755
+0.645,100 kru tetap sejak 2029,2056,1407,1.0
+0.645,tumbuh sampai 250 kru pada 2032,2027,20,0.0
+0.645,tumbuh sampai 250 kru pada 2032,2028,740,0.017
+0.645,tumbuh sampai 250 kru pada 2032,2029,1850,0.058
+0.645,tumbuh sampai 250 kru pada 2032,2031,3700,0.201
+0.645,tumbuh sampai 250 kru pada 2032,2032,4625,0.304
+0.645,tumbuh sampai 250 kru pada 2032,2034,4625,0.509
+0.645,tumbuh sampai 250 kru pada 2032,2036,4625,0.714
+0.645,tumbuh sampai 250 kru pada 2032,2038,1200,0.819
+0.645,tumbuh sampai 250 kru pada 2032,2039,911,0.84
+0.645,tumbuh sampai 250 kru pada 2032,2041,676,0.872
+0.645,tumbuh sampai 250 kru pada 2032,2046,361,0.924
+0.645,tumbuh sampai 250 kru pada 2032,2056,1407,1.0

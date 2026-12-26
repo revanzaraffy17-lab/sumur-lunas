@@ -1,0 +1,24 @@
+ukuran,semua_biaya,biaya_rerata_le_60jt,label
+Texas: peluang tanpa defisit,0.0,0.0,turunan
+Texas: porsi biaya tutup terbayar pungutan P50,0.0017,0.0032,turunan
+Louisiana: peluang tanpa defisit,0.0,0.0,turunan
+Louisiana: porsi biaya tutup terbayar pungutan P50,0.0112,0.0204,turunan
+Ohio: peluang tanpa defisit,0.0,0.0,turunan
+Ohio: porsi biaya tutup terbayar pungutan P50,0.0279,0.051,turunan
+Usulan AS 2025: peluang tanpa defisit,0.524,1.0,turunan
+Usulan AS 2025: porsi biaya tutup terbayar pungutan P50,0.9585,1.0,turunan
+T5: peluang tanpa defisit,0.707,1.0,turunan
+T5: porsi biaya tutup terbayar pungutan P50,1.0,1.0,turunan
+TL: peluang tanpa defisit,0.856,1.0,turunan
+TL: porsi biaya tutup terbayar pungutan P50,1.0,1.0,turunan
+Menabung sendiri: porsi sumur hidup yang lunas P50,0.379,0.546,turunan
+"Tangga Lunas, kumpulan 126 sumur: peluang tanpa defisit",0.83,1.0,turunan
+"Tangga Lunas, kumpulan 500 sumur: peluang tanpa defisit",0.85,1.0,turunan
+"Tangga Lunas, kumpulan 2000 sumur: peluang tanpa defisit",0.856,1.0,turunan
+"TL: biaya tutup yang terbayar pungutan, Rp triliun P50",3.26,1.84,turunan
+TL: porsi terbayar P10,0.9,1.0,turunan
+"Tangga Lunas, biaya rerata Rp20-40 juta (n=114): peluang; porsi terbayar P50",1.0,1.0,turunan
+"Tangga Lunas, biaya rerata Rp40-60 juta (n=334): peluang; porsi terbayar P50",1.0,1.0,turunan
+"Tangga Lunas, biaya rerata Rp60-80 juta (n=460): peluang; porsi terbayar P50",0.989,1.0,turunan
+"Tangga Lunas, biaya rerata Rp80-100 juta (n=360): peluang; porsi terbayar P50",0.961,1.0,turunan
+"Tangga Lunas, biaya rerata Rp100-199 juta (n=732): peluang; porsi terbayar P50",0.631,0.972,turunan

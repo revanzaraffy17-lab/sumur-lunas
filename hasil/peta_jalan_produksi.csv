@@ -1,0 +1,37 @@
+rerata_bph,aturan_tarif,porsi_sumur_sulit,jadwal,tanpa_defisit_semua,tanpa_defisit_le60,talangan_P90_semua_rp_T,talangan_P90_le60_rp_T,talangan_P50_semua_rp_T,porsi_terbayar_P50,porsi_terbayar_P10,porsi_terbayar_le60_P50,label
+0.1375,TL,0,"serentak 2027, tanpa antrean",0.05,0.214,1.94,0.46,0.72,0.496,0.253,0.922,turunan
+0.1375,TL,0,"peta jalan, antrean tiga tahun",0.029,0.127,1.6,0.38,0.61,0.41,0.206,0.758,turunan
+0.206,TL,0,"serentak 2027, tanpa antrean",0.141,0.5,2.35,0.33,0.68,0.661,0.341,0.996,turunan
+0.206,TL,0,"peta jalan, antrean tiga tahun",0.094,0.339,2.08,0.36,0.62,0.552,0.282,0.864,turunan
+0.275,TL,0,"serentak 2027, tanpa antrean",0.279,0.746,2.39,0.12,0.42,0.824,0.427,1.0,turunan
+0.275,TL,0,"peta jalan, antrean tiga tahun",0.201,0.574,2.23,0.19,0.47,0.697,0.359,0.906,turunan
+0.4435,TL,0,"serentak 2027, tanpa antrean",0.61,0.984,1.74,0.0,0.0,0.988,0.646,1.0,turunan
+0.4435,TL,0,"peta jalan, antrean tiga tahun",0.501,0.933,1.9,0.0,0.0,0.913,0.554,1.0,turunan
+0.645,TL,0,"serentak 2027, tanpa antrean",0.856,1.0,0.42,0.0,0.0,1.0,0.9,1.0,turunan
+0.645,TL,0,"peta jalan, antrean tiga tahun",0.766,0.993,0.87,0.0,0.0,1.0,0.783,1.0,turunan
+0.275,T5,0,"serentak 2027, tanpa antrean",0.173,0.6,2.9,0.47,0.95,0.598,0.313,1.0,turunan
+0.275,T5,0,"peta jalan, antrean tiga tahun",0.116,0.455,2.73,0.59,1.0,0.47,0.244,0.871,turunan
+0.275,T8,0,"serentak 2027, tanpa antrean",0.478,0.951,2.07,0.0,0.08,0.957,0.5,1.0,turunan
+0.275,T8,0,"peta jalan, antrean tiga tahun",0.377,0.875,2.1,0.04,0.33,0.752,0.39,1.0,turunan
+0.645,T5,0,"serentak 2027, tanpa antrean",0.707,1.0,1.81,0.0,0.0,1.0,0.646,1.0,turunan
+0.645,T5,0,"peta jalan, antrean tiga tahun",0.575,0.987,2.32,0.0,0.0,1.0,0.523,1.0,turunan
+0.645,T8,0,"serentak 2027, tanpa antrean",0.935,1.0,0.0,0.0,0.0,1.0,1.0,1.0,turunan
+0.645,T8,0,"peta jalan, antrean tiga tahun",0.875,1.0,0.5,0.0,0.0,1.0,0.837,1.0,turunan
+0.275,TL,0.005,"serentak 2027, tanpa antrean",0.137,0.446,2.85,0.59,0.88,0.688,0.379,0.991,turunan
+0.275,TL,0.005,"peta jalan, antrean tiga tahun",0.084,0.283,2.65,0.65,0.87,0.582,0.319,0.871,turunan
+0.275,TL,0.01,"serentak 2027, tanpa antrean",0.063,0.232,3.34,1.12,1.32,0.599,0.344,0.884,turunan
+0.275,TL,0.01,"peta jalan, antrean tiga tahun",0.041,0.158,3.08,1.1,1.27,0.508,0.29,0.75,turunan
+0.275,TL,0.03,"serentak 2027, tanpa antrean",0.0,0.0,5.37,3.34,3.22,0.387,0.24,0.489,turunan
+0.275,TL,0.03,"peta jalan, antrean tiga tahun",0.001,0.002,4.9,3.1,2.98,0.327,0.202,0.416,turunan
+0.645,TL,0.005,"serentak 2027, tanpa antrean",0.787,0.996,1.02,0.0,0.0,1.0,0.812,1.0,turunan
+0.645,TL,0.005,"peta jalan, antrean tiga tahun",0.665,0.964,1.45,0.0,0.0,0.946,0.7,1.0,turunan
+0.645,TL,0.01,"serentak 2027, tanpa antrean",0.694,0.973,1.7,0.0,0.0,0.985,0.728,1.0,turunan
+0.645,TL,0.01,"peta jalan, antrean tiga tahun",0.557,0.897,2.07,0.01,0.0,0.927,0.629,1.0,turunan
+0.645,TL,0.03,"serentak 2027, tanpa antrean",0.254,0.498,4.25,1.79,1.31,0.808,0.521,0.958,turunan
+0.645,TL,0.03,"peta jalan, antrean tiga tahun",0.16,0.353,4.56,2.07,1.75,0.697,0.449,0.867,turunan
+0.275,TL,-0.1,"serentak 2027, tanpa antrean",0.221,0.663,2.81,0.23,0.65,0.749,0.389,1.0,turunan
+0.275,TL,-0.1,"peta jalan, antrean tiga tahun",0.159,0.509,2.62,0.3,0.66,0.633,0.326,0.895,turunan
+0.275,TL,-0.3,"serentak 2027, tanpa antrean",0.143,0.513,3.68,0.55,1.12,0.634,0.329,0.992,turunan
+0.275,TL,-0.3,"peta jalan, antrean tiga tahun",0.098,0.342,3.35,0.6,1.09,0.535,0.276,0.882,turunan
+0.275,TL,-0.5,"serentak 2027, tanpa antrean",0.096,0.382,4.51,0.9,1.6,0.55,0.285,0.983,turunan
+0.275,TL,-0.5,"peta jalan, antrean tiga tahun",0.07,0.268,4.12,0.91,1.52,0.464,0.239,0.851,turunan
