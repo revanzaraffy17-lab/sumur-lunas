@@ -1,0 +1,31 @@
+rerata_bph,ukuran,P10,P50,P90,label
+0.1375,porsi warisan,0.5,0.61,0.69,turunan
+0.1375,tutup warisan (T),0.87,1.5,2.47,turunan
+0.1375,tutup masa depan (T),0.57,0.97,1.62,turunan
+0.1375,tanah lama semua sumur (T),0.69,1.88,3.76,turunan
+0.1375,tutup semua sumur (T),1.47,2.51,4.1,turunan
+0.1375,biaya tutup rerata (juta),32.62,55.51,90.84,turunan
+0.206,porsi warisan,0.33,0.47,0.57,turunan
+0.206,tutup warisan (T),0.61,1.13,1.95,turunan
+0.206,tutup masa depan (T),0.77,1.33,2.21,turunan
+0.206,tanah lama semua sumur (T),0.69,1.88,3.76,turunan
+0.206,tutup semua sumur (T),1.47,2.51,4.1,turunan
+0.206,biaya tutup rerata (juta),32.62,55.51,90.84,turunan
+0.275,porsi warisan,0.22,0.36,0.48,turunan
+0.275,tutup warisan (T),0.43,0.87,1.59,turunan
+0.275,tutup masa depan (T),0.91,1.57,2.62,turunan
+0.275,tanah lama semua sumur (T),0.69,1.88,3.76,turunan
+0.275,tutup semua sumur (T),1.47,2.51,4.1,turunan
+0.275,biaya tutup rerata (juta),32.62,55.51,90.84,turunan
+0.375,porsi warisan,0.13,0.26,0.39,turunan
+0.375,tutup warisan (T),0.27,0.62,1.23,turunan
+0.375,tutup masa depan (T),1.06,1.81,2.98,turunan
+0.375,tanah lama semua sumur (T),0.69,1.88,3.76,turunan
+0.375,tutup semua sumur (T),1.47,2.51,4.1,turunan
+0.375,biaya tutup rerata (juta),32.62,55.51,90.84,turunan
+0.645,porsi warisan,0.04,0.13,0.24,turunan
+0.645,tutup warisan (T),0.09,0.31,0.72,turunan
+0.645,tutup masa depan (T),1.26,2.13,3.52,turunan
+0.645,tanah lama semua sumur (T),0.69,1.88,3.76,turunan
+0.645,tutup semua sumur (T),1.47,2.51,4.1,turunan
+0.645,biaya tutup rerata (juta),32.62,55.51,90.84,turunan

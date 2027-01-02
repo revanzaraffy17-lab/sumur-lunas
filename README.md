@@ -40,11 +40,12 @@ python3 model/uji_peta_jalan.py hasil
 python3 model/uji_kapasitas_kru.py hasil
 python3 model/uji_kabupaten_dan_sumur_sulit.py hasil
 python3 model/cek_silang_program_nyata.py hasil
+python3 model/uji_tutup_dulu.py hasil
 ```
 
 Benih acak dikunci, jadi hasilnya selalu sama.
 
-`uji_pembanding_skema.py` memasang tarif skema lain (Texas, Louisiana, Ohio, dan usulan Purvis & Boettner 2025) pada sumur yang sama. `uji_kepekaan_produksi.py` menunjukkan apa yang terjadi pada enam tingkat produksi per sumur, dari 0,14 sampai 1,2 barel per hari. `uji_masuk_bertahap.py` menguji pungutan yang mulai bertahap dan sumur yang lebih dalam. `uji_peta_jalan.py` menghitung semua uji utama menurut peta jalan (126 sumur memungut pada 2027, semua kabupaten sejak 2028), termasuk talangan pada seluruh rentang biaya, sumur yang berbiaya dua kali lipat karena anulusnya tidak disemen, dan peluang menurut kelompok biaya rerata (`hasil/peta_jalan_kelompok_biaya.csv`). `uji_kapasitas_kru.py` menghitung berapa cepat semua sumur tertutup bila jumlah kru tumbuh sampai 250. `uji_kabupaten_dan_sumur_sulit.py` menguji dana yang dikelola terpisah per kabupaten dan sumur yang jauh lebih mahal ditutup.
+`uji_pembanding_skema.py` memasang tarif skema lain (Texas, Louisiana, Ohio, dan usulan Purvis & Boettner 2025) pada sumur yang sama. `uji_kepekaan_produksi.py` menunjukkan apa yang terjadi pada enam tingkat produksi per sumur, dari 0,14 sampai 1,2 barel per hari. `uji_masuk_bertahap.py` menguji pungutan yang mulai bertahap dan sumur yang lebih dalam. `uji_peta_jalan.py` menghitung semua uji utama menurut peta jalan (126 sumur memungut pada 2027, semua kabupaten sejak 2028), termasuk talangan pada seluruh rentang biaya, sumur yang berbiaya dua kali lipat karena anulusnya tidak disemen, dan peluang menurut kelompok biaya rerata (`hasil/peta_jalan_kelompok_biaya.csv`). `uji_kapasitas_kru.py` menghitung berapa cepat semua sumur tertutup bila jumlah kru tumbuh sampai 250. `uji_tutup_dulu.py` memisahkan biaya menutup sumur dari biaya memulihkan tanah lama, lalu membandingkan peluang dana bila pungutan menanggung keduanya atau penutupan saja (`hasil/tutup_dulu.csv`). Halaman purwarupa masih memakai satu tagihan gabungan, rata-rata Rp59,6 juta per sumur. `uji_kabupaten_dan_sumur_sulit.py` menguji dana yang dikelola terpisah per kabupaten dan sumur yang jauh lebih mahal ditutup.
 
 Data produksi per sumur belum terbuka untuk umum, jadi hasil utama dibaca pada dua skenario: rendah (0,275 barel per hari) dan setara Musi Banyuasin 2022 (0,645). Skenario kedua dijalankan dengan menambah angkanya:
 
